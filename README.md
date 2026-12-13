@@ -29,10 +29,6 @@ It uses the algorithms from class: insertion sort, bubble sort, selection sort, 
 - **Find a Player**: linear search and binary search look for the same player on a sorted leaderboard, so you can
   see how many fewer checks binary search needs.
 
-## Screenshots
-
-<!-- add a screenshot of each tab here -->
-
 ## How to run it
 
 You need Python 3.10 or newer.
