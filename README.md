@@ -4,7 +4,7 @@ CISC 121 Individual Project
 
 ## Demo Video
 
-[Watch the demo](PASTE_YOUR_VIDEO_LINK_HERE)
+[Watch the demo](https://queensuca-my.sharepoint.com/:v:/g/personal/25qq_queensu_ca/IQDA11pd2zzUTJGZzXkrZ3tqARNe6yg0VzuU2f_X9t6hKdw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tFwBVj)
 
 ## What it is
 
